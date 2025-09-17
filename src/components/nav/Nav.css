@@ -1,0 +1,33 @@
+nav{
+    z-index: 3;
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    width: max-content;
+    padding: 1rem 1.7rem;
+    background: rgba(255, 255, 255, .1);
+    border-radius: 3rem;
+    bottom: 1rem;
+}
+
+nav a{
+    display: flex;
+    padding: 1rem .9rem;
+    color: var(--color-primary);
+    transition: var(--transition);
+    background: transparent;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    outline: none;
+}
+
+nav a:hover{
+    background: var(--color-primary);
+    color: var(--color-light);
+}
+
+nav a.active{
+    background: var(--button__background);
+    color: var(--color-light);
+}
